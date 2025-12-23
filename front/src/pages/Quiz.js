@@ -9,7 +9,7 @@ export default function Quiz() {
   const nav = useNavigate();
 
   useEffect(() => {
-    axios.get('http://localhost:5000/api/questions')
+    axios.get('https://quiz-app-kthm.onrender.com/api/questions')
       .then(res => setQuestions(res.data))
       .catch(err => console.log(err));
   }, []);
