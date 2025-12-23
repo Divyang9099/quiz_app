@@ -1,0 +1,6 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7fb; display:flex; justify-content:center; align-items:center; height:100vh; }
+.card { background: #fff; padding: 2rem 2.5rem; border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,.08); text-align:center; }
+ul.options { list-style:none; padding:0; margin:1.2rem 0; }
+ul.options li { margin:.6rem 0; }
+button { width:100%; padding:.6rem; font-size:1rem; border:none; border-radius:8px; background:#3f63d3; color:#fff; cursor:pointer; }
+button:hover { background:#2a4bc0; }
